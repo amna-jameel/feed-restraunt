@@ -209,3 +209,8 @@ if (menuBtn && navLinks) {
   });
 
 }
+document.getElementById("contact-btn").addEventListener("click", () => {
+    document.getElementById("contact").scrollIntoView({
+        behavior: "smooth"
+    });
+});
