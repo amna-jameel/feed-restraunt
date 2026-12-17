@@ -1,0 +1,122 @@
+FEED RESTAURANT WEBSITE — PROMPT LOG Compiled from the related Feed
+Restaurant assignment conversations Date: 17 December 2026
+
+Note: This file organizes the prompts and change requests from the Feed
+Restaurant website conversations. Some informal messages have been
+rewritten into clearer prompt form, so this is not a word-for-word
+transcript. GSAP was discussed as a possible enhancement, but it was NOT
+implemented.
+
+1.  MAIN ASSIGNMENT
+
+-   Build a professional one-page website for a local business in
+    Bahawalpur using HTML and CSS.
+-   The selected business is Feed Restaurant.
+-   Include navigation, hero, menu/favorites, meal packages/pricing,
+    customer reviews, contact form, location with Google Map, and
+    footer.
+-   Make the website responsive for desktop, tablet, and mobile.
+-   Use semantic HTML, an external CSS file, Google Fonts, working
+    section links, and suitable food images with alt text.
+-   Make the website look like a real local restaurant website.
+-   Write the website content yourself instead of using generic
+    placeholder text.
+
+2.  DESIGN DIRECTION
+
+-   Make the Feed Restaurant website attractive, premium, and
+    professional.
+-   Use a restaurant-appropriate color palette and consistent styling.
+-   Keep food imagery prominent.
+-   Avoid unnecessary changes to sections that are not being worked on.
+-   When a change is requested for only one section, update only that
+    section and leave the rest of the website unchanged.
+
+3.  HERO SECTION — KHANA-INSPIRED REDESIGN REQUEST
+
+-   Redesign only the hero section in a style inspired by the KHANA
+    reference website: https://khana-demo.vercel.app/
+-   Aim for a cinematic, premium, restaurant-focused appearance.
+-   Consider a dark food-themed background, strong typography, a short
+    welcome message, and clear calls to action.
+-   Keep the existing food platter image prominent.
+-   Use the existing image path: images/BBQPlatter (2).png.
+-   Do not change the other website sections.
+-   Make the hero responsive on desktop, tablet, and mobile.
+-   The KHANA-inspired redesign was discussed, but the user later shared
+    the original hero HTML again. Do not describe the redesign as
+    completed unless it is actually applied to the project.
+
+4.  GSAP — DISCUSSED, NOT IMPLEMENTED
+
+-   A GSAP animation with ScrollTrigger was discussed as a possible
+    enhancement for the hero platter image.
+-   The idea was to animate the hero text and platter image and add
+    subtle movement while scrolling.
+-   GSAP was NOT implemented in the website.
+-   Do not list GSAP or ScrollTrigger as completed work. Only include
+    them as a proposed idea if describing future improvements.
+-   The assignment’s stated focus is HTML and CSS, so JavaScript
+    animation should only be added if the instructor permits it.
+
+5.  HERO CSS / RESPONSIVE WORK
+
+-   Work on the hero section only when asked; do not rewrite the
+    complete stylesheet.
+-   Preserve the existing food platter image and its path unless asked
+    to change it.
+-   Make sure CSS selectors match the actual HTML class names.
+-   Check tablet and mobile layouts so the text and platter image do not
+    overflow.
+-   Remove or replace old hero-only animation rules only if a new
+    animation is actually implemented and conflicts with them.
+
+6.  FOOTER CONTENT REQUESTS
+
+-   Improve the footer so it contains useful restaurant information.
+-   Include the restaurant address, phone number, email, and opening
+    hours.
+-   Add social media links for Facebook, Instagram, and TikTok.
+-   Include a customer-review link where appropriate.
+-   Keep the footer consistent with the rest of the website.
+
+7.  MENU CONTENT EDIT
+
+-   Write a suitable short menu description for Seekh Kabab.
+-   The description should mention grilled minced meat, spices, and
+    herbs, and sound appropriate for a restaurant menu.
+-   Suggested copy: “Juicy, perfectly grilled minced meat kababs
+    seasoned with aromatic spices and herbs.”
+
+8.  NAVIGATION BUTTON BEHAVIOR
+
+-   Keep the “Book a Table” control as a button, not an anchor.
+-   Give the button a valid ID (for example, contact-btn).
+-   Use JavaScript to scroll smoothly to the Contact section when the
+    button is clicked, if this behavior is required.
+-   Do not use an invalid ID value such as id=“#contact”.
+
+9.  PROJECT / AI WORK NOTES
+
+-   Preserve the original website version in a separate version-1 file
+    or folder before applying refinements.
+-   Record the actual prompts, changes made, suggestions rejected, and
+    what was learned in ai-notes.txt.
+-   Keep the code understandable so the developer can explain the HTML
+    and CSS.
+-   Clearly distinguish between ideas discussed, code suggested, and
+    changes actually implemented.
+
+10. IMPORTANT WORKING INSTRUCTIONS
+
+-   Do not modify unrelated sections when the request is limited to the
+    hero.
+-   Use existing project images instead of inventing new image paths.
+-   Keep the existing food platter image path unchanged unless
+    explicitly asked to replace it.
+-   Prefer practical, copy-ready code and explain where each code block
+    should be placed.
+-   Check that HTML class names and CSS selectors match before providing
+    replacement code.
+-   Preserve the requested HTML element type, such as keeping a button
+    as a button.
